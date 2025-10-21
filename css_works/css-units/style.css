@@ -1,0 +1,18 @@
+.container{
+    width: 80%;
+    height: 500px;
+    background-color: aqua;
+    border: black 2px solid;
+}
+.box{
+     width: 60%;
+    height: 250px;
+    background-color: rgb(255, 119, 0);
+    border: black 2px solid;
+}
+.item{
+     width: 40%;
+    height: 100px;
+    background-color: rgb(128, 0, 255);
+    border: black 2px solid;
+}

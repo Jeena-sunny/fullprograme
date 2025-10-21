@@ -1,0 +1,14 @@
+.border{
+    border:black 2px solid;
+
+}
+.widthing{
+    width:400px;
+    border-radius: 10px;
+}
+.bg-danger{
+    background-color:red ;
+}
+.bg-warning{
+    background-color:yellow;
+}

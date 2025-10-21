@@ -1,0 +1,63 @@
+.image{
+    height: 50px;
+    width: 50px;
+    margin-left: auto;
+    margin-right: auto;
+     padding-right: 166px;
+}
+
+.name
+{ height:100px;
+    width: 200px;
+    margin-left: auto;
+    margin-right: auto; 
+    margin-top: -32px;
+    padding-left: 59px;
+}
+.text-box{
+   width: 395px;
+   height: 246px;
+    border: black 1px solid;
+    border-radius: 2px;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: rgba(249, 250, 250, 0.797);
+    margin-top: 180px;
+}
+.user-name{
+    padding-left: 14px;
+  padding-top: 22px;
+}
+.box1{
+margin-top: 7px;
+  padding-right: 201px;
+  padding-bottom: 6px;
+}
+.forgot-password{
+    padding-left: 248px;
+  margin-top: -20px;
+}
+.forgot{
+   
+  margin-left: 191px;
+}
+.box3 {
+  margin-top: 27px;
+  padding-right: 184px;
+  padding-bottom: 6px;
+  margin-left: 15px;
+  padding-left: 135px;
+  background-color: green;
+  color: white;
+}
+.second-box {
+  border: black 1px solid;
+  border-radius: 2px;
+  margin-left: auto;
+  margin-right: auto;
+  width: 394px;
+  height: 59px;
+  margin-top: 42px;
+  padding-left: 14px;
+  background-color: rgba(249, 250, 250, 0.797);
+}

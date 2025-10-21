@@ -1,0 +1,15 @@
+body{
+    height: 100vh;
+      background: linear-gradient(135deg, #2b0f00 0%, #ff6600 70%, #ff9933 100%);
+transition: transform o.5s ease-in;
+    /* background-color: #ff6600; */
+}
+.desigh{
+    border: 2px solid black;
+   background-color: white;
+  /* background: linear-gradient(135deg, #2b0f00 0%, #ff6600 70%, #ff9933 100%); */
+transition: transform o.5s ease-in;
+}
+.desigh:hover{
+ transform: translateY(-25px);
+}

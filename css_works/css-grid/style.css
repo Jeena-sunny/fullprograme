@@ -1,0 +1,19 @@
+.grid-container{
+width: 50%;
+height: 500px;
+background-color: aquamarine;
+display: grid;
+/* grid-template-rows: 1fr 1fr 1fr;
+ */
+ grid-template-rows: repeat(3,1fr);
+/* grid-template-columns: 1fr 1fr 1fr; */
+grid-template-columns: repeat(3,1fr);
+gap: 5px;
+padding: 10px;
+}
+.grid-item{
+    /* width: 100px; */
+    /* height: 100px; */
+    background-color: blueviolet;
+    text-align: center;
+}

@@ -1,0 +1,23 @@
+.container{
+    width: 75%;
+    height: 400px;
+    border: black 2px solid;
+    background-color: aquamarine;
+    display: flex;
+    /* justify-content: space-around; */
+/* justify-content: space-between; */
+justify-content: space-evenly;
+/* justify-content: center; */
+/* justify-content: end; */
+/* justify-content: start; */
+/* align-items: center; */
+align-items: end;
+/* align-items: flex-end; */
+
+}
+.item{
+    width: 20%;
+    height: 200px;
+     border: black 2px solid;
+     background-color: blueviolet;
+}

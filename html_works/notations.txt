@@ -1,0 +1,11 @@
+Notations
+touppercase
+
+
+snake_case => to_upper_case
+camelCase  => toUpperCase
+PascalCase => ToUpperCase
+
+no rules for html files
+about-us.html 
+hai-us.html

@@ -1,0 +1,38 @@
+body{
+height: 100vh;
+display: flex;
+justify-content: center;
+}
+
+.card{
+border: black 2px solid;
+  height: 418px;
+  width: 234px;
+   background-color: aliceblue; */
+}
+.sub-box {
+  width: 235px;
+}
+
+.image-card>img{
+    
+    width: 100%;
+}
+
+.heading{
+    padding-left: 9px;
+}
+.second{
+    margin-top: -7px;
+}
+.sub-box{
+width: 127px;
+  background-color: brown;
+  color: white;
+  height: 31px;
+  margin-left: 5px;
+ display: flex;
+  justify-content: center;
+   align-items: center;
+     border-radius: 5px
+}
